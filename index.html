@@ -1,348 +1,397 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>1ª Corrida de Rua de Antônio Gonçalves</title>
-    <meta name="description" content="Site oficial da 1ª Corrida de Rua de Antônio Gonçalves. Inscreva-se e participe deste evento esportivo histórico!">
-    
-    <!-- Fontes -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome para ícones -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AG Night Run 2027</title>
+<meta name="description" content="Plataforma da AG Night Run, corrida de rua noturna de Antônio Gonçalves-BA: 3ª edição, lista de espera, fotos, resultados e contato.">
+<meta property="og:title" content="3ª AG Night Run">
+<meta property="og:description" content="A corrida de rua noturna de Antônio Gonçalves-BA volta em 2027. Entre na lista de espera.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://agnightrun.com.br/">
+<meta property="og:image" content="https://agnightrun.com.br/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://agnightrun.com.br/">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" href="assets/img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <div class="container header-container">
-            <div class="logo">
-                <a href="index.html">
-                    <img src="images/logo.png" alt="Logo 1ª Corrida de Rua de Antônio Gonçalves">
-                </a>
-            </div>
-            
-            <div class="mobile-menu-btn">
-                <i class="fas fa-bars"></i>
-            </div>
-            
-            <ul class="nav-menu">
-                <li><a href="index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="regulamento.html">Regulamento</a></li>
-                <li><a href="inscricao.html">Inscrição</a></li>
-                <li><a href="kit.html">Kit do Atleta</a></li>
-                <li><a href="premiacao.html">Premiação</a></li>
-                <li><a href="duvidas.html">Dúvidas</a></li>
-                <li><a href="contato.html">Contato</a></li>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-rota" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h12l-2.5 4 2.5 4H5"/></symbol>
+  <symbol id="i-hora" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H8z"/><path d="M8 9h8M8 12.5h5"/></symbol>
+  <symbol id="i-foto" viewBox="0 0 24 24"><path d="M4 8h3.5l2-3h5l2 3H20v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-lista" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></symbol>
+  <symbol id="i-cartao" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></symbol>
+  <symbol id="i-camisa" viewBox="0 0 24 24"><path d="M8 3 3 6l2 4 2-1v12h10V9l2 1 2-4-5-3c-.6 1.5-2 2.5-4 2.5S8.6 4.5 8 3z"/></symbol>
+  <symbol id="i-trofeu" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.3 10.8 7.4-3.6M8.3 13.2l7.4 3.6"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+</svg>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="AG Night Run, início"><img src="assets/img/logo.png" alt="AG Night Run" width="560" height="501"></a>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#inicio" data-nav="inicio">Início</a>
+    <a href="#ag-night-run-2027" data-nav="prova">Prova 2027</a>
+    <a href="#resultados" data-nav="resultados">Resultados</a>
+    <a href="#fotos" data-nav="fotos">Fotos</a>
+    <a href="#contato" data-nav="contato">Contato</a>
+  </nav>
+  <a class="bt bt-escuro bt-p atleta" href="#area-do-atleta" data-nav="area"><svg class="ic"><use href="#i-user"/></svg>Área do Atleta</a>
+  <button class="menu-bt" id="menuBt" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main>
+<!-- INÍCIO -->
+<div data-view="inicio">
+  <section class="banner">
+    <picture>
+      <source media="(min-width: 701px)" srcset="assets/img/hero-2000.jpg">
+      <img src="assets/img/hero-1080.jpg" alt="Largada da 2ª AG Night Run embaixo do pórtico iluminado" width="1080" height="1350">
+    </picture>
+    <div class="banner-txt">
+      <span class="pill pill-ok">Lista de espera aberta</span>
+      <h1 class="nome-prova">3ª AG Night Run</h1>
+      <p>A corrida de rua noturna de Antônio Gonçalves-BA volta em 2027. Data e inscrições em breve, aqui na plataforma.</p>
+      <div class="acoes">
+        <a class="bt bt-neon" href="#ag-night-run-2027">Ver a prova</a>
+        <a class="bt bt-escuro" href="#lista-de-espera">Entrar na lista de espera</a>
+      </div>
+    </div>
+    <p class="credito">Foto: Hery</p>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="cab"><h2>Próximas provas</h2><a class="mais" href="#ag-night-run-2027">Ver página da prova <svg class="ic"><use href="#i-seta"/></svg></a></div>
+      <article class="card-dest">
+        <a class="card-dest-foto" href="#ag-night-run-2027" aria-label="Abrir a 3ª AG Night Run"><img src="assets/img/fotos/hery-45-p.jpg" alt="Pelotão saindo na largada da AG Night Run" width="1280" height="800" loading="lazy">
+          <span class="selo selo-grande"><b>2027</b><small>em breve</small></span></a>
+        <div class="card-dest-txt">
+          <p class="cat">Corrida de rua noturna</p>
+          <h3><a href="#ag-night-run-2027">3ª AG Night Run</a></h3>
+          <ul class="meta">
+            <li><svg class="ic"><use href="#i-cal"/></svg>Data em breve</li>
+            <li><svg class="ic"><use href="#i-pin"/></svg>Antônio Gonçalves - BA</li>
+            <li><svg class="ic"><use href="#i-rota"/></svg>5 km e 3 km na edição de 2026</li>
+          </ul>
+          <span class="pill pill-ok">Lista de espera aberta</span>
+          <div class="acoes">
+            <a class="bt bt-neon" href="#lista-de-espera">Entrar na lista</a>
+            <a class="bt bt-escuro" href="#ag-night-run-2027">Ver a prova</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="band escuro">
+    <div class="wrap">
+      <div class="cab"><h2>Edições anteriores</h2><a class="mais" href="#resultados">Resultados <svg class="ic"><use href="#i-seta"/></svg></a></div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-foto"><img src="assets/img/ed-2026.jpg" alt="Coreto da Praça Presidente Kennedy com corredores na 2ª edição" width="900" height="900" loading="lazy"><span class="selo"><small>nov</small><b>14</b><small>2026</small></span></div>
+          <div class="card-txt">
+            <p class="cat">Corrida de rua noturna</p>
+            <h3>2ª AG Night Run</h3>
+            <ul class="meta">
+              <li><svg class="ic"><use href="#i-hora"/></svg>19h</li>
+              <li><svg class="ic"><use href="#i-rota"/></svg>5 km e 3 km</li>
+              <li><svg class="ic"><use href="#i-pin"/></svg>Antônio Gonçalves - BA</li>
             </ul>
+            <div class="card-pe"><span class="pill">Encerrada</span><a class="bt bt-escuro bt-p" href="#fotos">Ver fotos</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-foto"><img src="assets/img/ed-2025.jpg" alt="Cartaz da 1ª AG Night Run, 15 de novembro de 2025" width="900" height="900" loading="lazy"><span class="selo"><small>nov</small><b>15</b><small>2025</small></span></div>
+          <div class="card-txt">
+            <p class="cat">Corrida de rua noturna</p>
+            <h3>1ª AG Night Run</h3>
+            <ul class="meta">
+              <li><svg class="ic"><use href="#i-hora"/></svg>19h</li>
+              <li><svg class="ic"><use href="#i-rota"/></svg>5 km</li>
+              <li><svg class="ic"><use href="#i-pin"/></svg>Antônio Gonçalves - BA</li>
+            </ul>
+            <div class="card-pe"><span class="pill">Encerrada</span><a class="bt bt-escuro bt-p" href="#fotos-2025">Ver fotos</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="cab"><h2>Como funciona</h2></div>
+      <div class="como">
+        <article><svg class="ic ic-g"><use href="#i-lista"/></svg><h3>Como me inscrevo?</h3><p>Quando as inscrições abrirem, você escolhe a distância, preenche seus dados e paga aqui no site. Quem está na lista de espera é avisado primeiro.</p></article>
+        <article><svg class="ic ic-g"><use href="#i-cartao"/></svg><h3>Como pago?</h3><p>Por PIX ou cartão, com confirmação na hora. O número de peito sai junto com a confirmação.</p></article>
+        <article><svg class="ic ic-g"><use href="#i-camisa"/></svg><h3>Como retiro o kit?</h3><p>Local, horário e documentos saem com o regulamento. Em 2026 a retirada foi no sábado da prova, das 9h às 15h.</p></article>
+        <article><svg class="ic ic-g"><use href="#i-trofeu"/></svg><h3>Como vejo meu resultado?</h3><p>A partir da 3ª edição, o resultado sai aqui, com busca pelo nome e certificado em PDF.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band escuro">
+    <div class="wrap">
+      <div class="cab"><h2>Fotos da 2ª edição</h2><a class="mais" href="#fotos">Ver as <span data-n-fotos>21</span> fotos <svg class="ic"><use href="#i-seta"/></svg></a></div>
+      <div class="tira-fotos" id="tiraFotos"></div>
+    </div>
+  </section>
+
+  <section class="band" id="patrocinio">
+    <div class="wrap duas duas-patro">
+      <figure class="foto-patro">
+        <img src="assets/img/patrocinio.jpg" alt="Painel de fotos da 2ª AG Night Run com as marcas parceiras" width="900" height="1350" loading="lazy">
+        <figcaption>Painel de fotos de 2026. Foto: Hery</figcaption>
+      </figure>
+      <div>
+        <h2>Sua marca na noite que parou AG</h2>
+        <p>Em 2026 as marcas parceiras estiveram no pórtico de largada, no painel de fotos e nos kits dos corredores. As cotas da 3ª edição estão abertas para conversa.</p>
+        <a class="bt bt-neon btPatro" href="#" target="_blank" rel="noopener">Quero patrocinar</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band chamada">
+    <div class="wrap chamada-in">
+      <div><h2>A 3ª edição começa na lista de espera</h2><p>Deixe seu nome e WhatsApp e saiba da data e da abertura das inscrições antes de todo mundo.</p></div>
+      <a class="bt bt-neon" href="#lista-de-espera">Entrar na lista de espera</a>
+    </div>
+  </section>
+</div>
+
+<!-- PÁGINA DA PROVA -->
+<div data-view="prova" hidden>
+  <section class="band prova-topo">
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><a href="#inicio">Início</a><span>›</span><a href="#inicio">Provas</a><span>›</span><span aria-current="page">3ª AG Night Run</span></nav>
+      <div class="prova-grade">
+        <figure class="cartaz">
+          <img src="assets/img/hero-1080.jpg" alt="Largada da 2ª AG Night Run, foto que ilustra a 3ª edição" width="1080" height="1350">
+          <div class="cartaz-txt"><img src="assets/img/logo.png" alt="" width="560" height="501"><b>3ª edição</b><span>2027 · Antônio Gonçalves - BA</span></div>
+        </figure>
+        <div class="prova-info">
+          <p class="cat">Corrida de rua noturna</p>
+          <h1 class="nome-prova">3ª AG Night Run</h1>
+          <span class="pill pill-ok">Lista de espera aberta</span>
+          <p class="lead">A corrida de rua noturna de Antônio Gonçalves-BA volta em 2027. A data, o percurso e o regulamento saem com a abertura das inscrições.</p>
+          <div class="acoes">
+            <a class="bt bt-neon" href="#lista">Entrar na lista de espera</a>
+            <a class="bt bt-escuro" id="btMapa" href="#" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg>Ver no mapa</a>
+          </div>
+          <div class="contagem" aria-live="polite">
+            <p>Dias até a prova</p>
+            <div class="contagem-caixas"><div><b id="cDias">—</b><span>dias</span></div><div><b id="cHoras">—</b><span>horas</span></div><div><b id="cMin">—</b><span>min</span></div><div><b id="cSeg">—</b><span>seg</span></div></div>
+            <small id="cNota">A contagem começa quando a data for anunciada.</small>
+          </div>
+          <dl class="infos">
+            <div><dt><svg class="ic"><use href="#i-cal"/></svg>Data</dt><dd>Em breve</dd></div>
+            <div><dt><svg class="ic"><use href="#i-rota"/></svg>Distâncias</dt><dd>5 km e 3 km<small>formato de 2026</small></dd></div>
+            <div><dt><svg class="ic"><use href="#i-pin"/></svg>Local</dt><dd>Praça Presidente Kennedy<small>largada e chegada</small></dd></div>
+            <div><dt><svg class="ic"><use href="#i-hora"/></svg>Largada</dt><dd>À noite<small>19h em 2026</small></dd></div>
+          </dl>
         </div>
-    </header>
-    
-    <!-- Banner Principal -->
-    <section class="banner">
-        <div class="container">
-            <h1>1ª CORRIDA DE RUA DE ANTÔNIO GONÇALVES</h1>
-            <p>06 de Julho de 2025 • Praça Presidente Kennedy • 07h</p>
-            <a href="inscricao.html" class="btn btn-large">INSCREVA-SE AGORA</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band escuro">
+    <div class="wrap duas duas-topo">
+      <div>
+        <h2>Sobre a prova</h2>
+        <p>A AG Night Run nasceu em 15 de novembro de 2025 como a 1ª corrida de rua de Antônio Gonçalves. Na 2ª edição, em 14 de novembro de 2026, a Praça Presidente Kennedy recebeu corredores, caminhantes e famílias para uma noite com aquecimento coletivo, pórtico iluminado, DJ e festa na chegada.</p>
+        <h3 class="sub">Percurso e regulamento</h3>
+        <p>O percurso, o regulamento, as categorias e a premiação de 2027 saem junto com a abertura das inscrições, aqui nesta página.</p>
+      </div>
+      <div>
+        <h2>Kit do atleta</h2>
+        <p>Em 2026 o kit teve camisa oficial, número de peito com chip, sacola e medalha de participação. O kit de 2027 sai com o regulamento.</p>
+        <div class="kit">
+          <img src="assets/img/fotos/hery-03-p.jpg" alt="Camisa oficial e medalha de 2026" width="640" height="800" loading="lazy">
+          <img src="assets/img/fotos/hery-04-p.jpg" alt="Corredora com a sacola do kit" width="640" height="800" loading="lazy">
+          <img src="assets/img/fotos/hery-06-p.jpg" alt="Medalha da 2ª edição" width="640" height="800" loading="lazy">
         </div>
-    </section>
-    
-    <!-- Contagem Regressiva -->
-    <section class="countdown">
-        <div class="container">
-            <div id="countdown-container" class="countdown-container">
-                <div class="countdown-item">
-                    <div id="days" class="countdown-number">0</div>
-                    <div class="countdown-label">Dias</div>
-                </div>
-                <div class="countdown-item">
-                    <div id="hours" class="countdown-number">0</div>
-                    <div class="countdown-label">Horas</div>
-                </div>
-                <div class="countdown-item">
-                    <div id="minutes" class="countdown-number">0</div>
-                    <div class="countdown-label">Minutos</div>
-                </div>
-                <div class="countdown-item">
-                    <div id="seconds" class="countdown-number">0</div>
-                    <div class="countdown-label">Segundos</div>
-                </div>
-            </div>
+        <p class="nota">Fotos de 2026: Hery</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap duas duas-form">
+      <div>
+        <h2>Lista de espera</h2>
+        <p>As inscrições da 3ª edição vão abrir aqui, com pagamento por PIX ou cartão. Quem entra na lista recebe o aviso no WhatsApp antes de todo mundo.</p>
+        <ol class="passos">
+          <li><b>Entre na lista</b><span>Nome, WhatsApp e cidade. Leva meio minuto.</span></li>
+          <li><b>Receba o aviso</b><span>Mandamos no seu WhatsApp quando as inscrições abrirem.</span></li>
+          <li><b>Garanta sua vaga</b><span>Inscrição e pagamento aqui na plataforma.</span></li>
+        </ol>
+      </div>
+      <div class="numeral" id="lista">
+        <i class="alfinete a1"></i><i class="alfinete a2"></i><i class="alfinete a3"></i><i class="alfinete a4"></i>
+        <div class="numeral-topo"><span>AG Night Run</span><span>Lista de espera</span></div>
+        <p class="numeral-num" aria-hidden="true">2027</p>
+        <form id="formLista" novalidate>
+          <div class="campos">
+            <label class="campo inteiro" for="lNome">Nome completo<input id="lNome" name="nome" autocomplete="name" required maxlength="80"></label>
+            <label class="campo" for="lZap">WhatsApp com DDD<input id="lZap" name="zap" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(74) 99999-0000" required maxlength="16"></label>
+            <label class="campo" for="lCidade">Cidade<input id="lCidade" name="cidade" autocomplete="address-level2" required maxlength="60"></label>
+            <label class="campo" for="lDist">Quero fazer
+              <select id="lDist" name="dist" required><option value="">Escolha</option><option>Corrida 5 km</option><option>Caminhada 3 km</option><option>Ainda não sei</option></select>
+            </label>
+            <label class="campo" for="lJa">Já participou?
+              <select id="lJa" name="ja"><option>Será a primeira vez</option><option>Corri em 2025</option><option>Corri em 2026</option><option>Corri nas duas</option></select>
+            </label>
+            <label class="aceite inteiro" for="lOk"><input id="lOk" name="ok" type="checkbox" required><span>Autorizo a organização da AG Night Run a usar meu nome e WhatsApp só para avisos sobre a corrida. <a href="#privacidade" data-abre="privacidade">Ver privacidade</a></span></label>
+          </div>
+          <p class="erro" id="lErro" role="alert"></p>
+          <button class="bt bt-preto" type="submit">Entrar na lista</button>
+        </form>
+        <div class="enviar" id="listaOk" hidden>
+          <h3>Falta só enviar</h3>
+          <p>O WhatsApp da organização abre com a sua mensagem pronta. Toque em enviar e pronto: seu nome entra na lista.</p>
+          <a class="bt bt-zap" id="listaZap" href="#" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+          <button class="bt-texto" type="button" id="listaVolta">Corrigir os dados</button>
         </div>
-    </section>
-    
-    <!-- Informações do Evento -->
-    <section class="section">
-        <div class="container">
-            <div class="section-title">
-                <h2>Informações do Evento</h2>
-            </div>
-            
-            <div class="info-cards">
-                <div class="info-card">
-                    <div class="info-card-icon">
-                        <i class="fas fa-calendar-alt"></i>
-                    </div>
-                    <h3>Data</h3>
-                    <p>06/07/2025 (Domingo)</p>
-                    <p>Largada às 07h</p>
-                </div>
-                
-                <div class="info-card">
-                    <div class="info-card-icon">
-                        <i class="fas fa-map-marker-alt"></i>
-                    </div>
-                    <h3>Local de Concentração</h3>
-                    <p>Praça Presidente Kennedy</p>
-                    <p>Antônio Gonçalves - BA</p>
-                </div>
-                
-                <div class="info-card">
-                    <div class="info-card-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h3>Participantes</h3>
-                    <p>Limite de 250 atletas</p>
-                    <p>Idade mínima: 16 anos</p>
-                </div>
-            </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band escuro">
+    <div class="wrap estreito">
+      <h2>Dúvidas</h2>
+      <details><summary>Quando é a 3ª edição?</summary><p>A data de 2027 ainda vai ser anunciada. Quem está na lista de espera fica sabendo primeiro.</p></details>
+      <details><summary>Quando abrem as inscrições?</summary><p>Em breve, aqui na plataforma, com pagamento por PIX ou cartão.</p></details>
+      <details><summary>Quais são as distâncias?</summary><p>Em 2026 foram 5 km de corrida e 3 km de caminhada. As distâncias de 2027 saem junto com o regulamento.</p></details>
+      <details><summary>Onde é a largada?</summary><p>Na Praça Presidente Kennedy, em Antônio Gonçalves-BA. A chegada também é lá.</p></details>
+      <details><summary>Como falo com a organização?</summary><p>Pelo WhatsApp <span class="nowrap" data-zap-txt></span> ou pelo Instagram @agnigthrun.</p></details>
+      <div class="compartilhar">
+        <p><svg class="ic"><use href="#i-share"/></svg>Compartilhar prova</p>
+        <div class="acoes">
+          <a class="bt bt-escuro bt-p" id="shZap" href="#" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="bt bt-escuro bt-p" id="shFace" href="#" target="_blank" rel="noopener">Facebook</a>
+          <button class="bt bt-escuro bt-p" type="button" id="shCopiar"><svg class="ic"><use href="#i-link"/></svg>Copiar link</button>
         </div>
-    </section>
-    
-    <!-- Sobre o Evento -->
-    <section class="section about">
-        <div class="container">
-            <div class="section-title">
-                <h2>Sobre o Evento</h2>
-            </div>
-            
-            <div class="about-content">
-                <div class="about-text">
-                    <p>A 1ª Corrida de Rua de Antônio Gonçalves é um evento histórico para nossa cidade, que visa proporcionar a prática do esporte através do atletismo, fundamentado na ação socioeducativa.</p>
-                    <p>Nosso objetivo é criar uma cultura e hábito esportivo, favorecendo o intercâmbio esportivo, cultural e solidário entre os atletas e o público em geral.</p>
-                    <p>Organizado por Douglas Borges e Manoel Neto, o evento contará com toda infraestrutura necessária para garantir a segurança e o bem-estar dos participantes.</p>
-                    <p>Venha fazer parte deste momento histórico para o esporte em nossa cidade!</p>
-                </div>
-                
-                <div class="about-image">
-                    <img src="images/cidade.jpeg" alt="Vista aérea de Antônio Gonçalves">
-                </div>
-            </div>
+        <p class="nota" id="shAviso" role="status"></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- RESULTADOS -->
+<div data-view="resultados" hidden>
+  <section class="band pagina">
+    <div class="wrap estreito">
+      <h1>Resultados</h1>
+      <p class="lead">A partir da 3ª edição, os resultados saem aqui: busca pelo nome ou número de peito, classificação geral e por categoria e certificado em PDF.</p>
+      <ul class="linhas">
+        <li><span class="selo selo-linha"><small>nov</small><b>14</b><small>2026</small></span><div><b>2ª AG Night Run</b><span>Antônio Gonçalves - BA · 5 km e 3 km</span></div><a class="bt bt-escuro bt-p" href="#fotos">Fotos</a></li>
+        <li><span class="selo selo-linha"><small>nov</small><b>15</b><small>2025</small></span><div><b>1ª AG Night Run</b><span>Antônio Gonçalves - BA · 5 km</span></div><a class="bt bt-escuro bt-p" href="#fotos-2025">Fotos</a></li>
+      </ul>
+      <div class="painel-aviso"><p>Quer receber o aviso das inscrições da 3ª edição?</p><a class="bt bt-neon" href="#lista-de-espera">Entrar na lista de espera</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- FOTOS -->
+<div data-view="fotos" hidden>
+  <section class="band pagina">
+    <div class="wrap">
+      <h1 id="fotosTitulo">Fotos da 2ª AG Night Run</h1>
+      <nav class="abas" aria-label="Álbuns de fotos"><a href="#fotos" data-album="2026"><span class="aba-ed">2ª edição · </span>2026</a><a href="#fotos-2025" data-album="2025"><span class="aba-ed">1ª edição · </span>2025</a><a href="#fotos-treinoes" data-album="treinos">Treinões</a></nav>
+      <p class="lead" id="fotosInfo">Toque numa foto para ampliar.</p>
+      <div class="galeria" id="galeria"></div>
+      <div class="videos"><p>Os vídeos da AG Night Run estão no nosso Instagram.</p><a class="bt bt-escuro" href="https://www.instagram.com/agnigthrun/reels/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-foto"/></svg>Assistir no Instagram</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- ÁREA DO ATLETA -->
+<div data-view="area" hidden>
+  <section class="band pagina">
+    <div class="wrap estreito">
+      <h1>Área do Atleta</h1>
+      <p class="lead">A área do atleta abre junto com as inscrições da 3ª edição. Com o seu login, você vai encontrar:</p>
+      <ul class="lista-ic">
+        <li><svg class="ic ic-g"><use href="#i-lista"/></svg><div><b>Sua inscrição</b><span>Distância, pagamento e número de peito.</span></div></li>
+        <li><svg class="ic ic-g"><use href="#i-camisa"/></svg><div><b>Kit e camisa</b><span>QR code para a retirada e troca do tamanho dentro do prazo.</span></div></li>
+        <li><svg class="ic ic-g"><use href="#i-trofeu"/></svg><div><b>Resultado e certificado</b><span>Seu tempo, sua colocação e o certificado em PDF.</span></div></li>
+      </ul>
+      <div class="painel-aviso"><p>Enquanto isso, entre na lista de espera para saber quando abre.</p><a class="bt bt-neon" href="#lista-de-espera">Entrar na lista de espera</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- CONTATO -->
+<div data-view="contato" hidden>
+  <section class="band pagina">
+    <div class="wrap duas duas-topo">
+      <div>
+        <h1>Contato</h1>
+        <p class="lead">Dúvidas, imprensa ou patrocínio: a organização responde pelo WhatsApp.</p>
+        <div class="canais">
+          <a class="canal" id="zapDireto" href="#" target="_blank" rel="noopener"><svg class="ic ic-g"><use href="#i-chat"/></svg><b>WhatsApp</b><span data-zap-txt></span></a>
+          <a class="canal" href="https://www.instagram.com/agnigthrun/" target="_blank" rel="noopener"><svg class="ic ic-g"><use href="#i-foto"/></svg><b>Instagram</b><span>@agnigthrun</span></a>
         </div>
-    </section>
-    
-    <!-- Serviços -->
-    <section class="section">
-        <div class="container">
-            <div class="section-title">
-                <h2>Serviços Inclusos</h2>
-            </div>
-            
-            <div class="services-grid">
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-ambulance"></i>
-                    </div>
-                    <h3>Ambulância</h3>
-                </div>
-                
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-user-md"></i>
-                    </div>
-                    <h3>Apoio Médico</h3>
-                </div>
-                
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-toilet"></i>
-                    </div>
-                    <h3>Banheiros</h3>
-                </div>
-                
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-coffee"></i>
-                    </div>
-                    <h3>Café da Manhã</h3>
-                </div>
-                
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-camera"></i>
-                    </div>
-                    <h3>Fotógrafos</h3>
-                </div>
-                
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-tint"></i>
-                    </div>
-                    <h3>Hidratação</h3>
-                </div>
-                
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3>Seguro Atleta</h3>
-                </div>
-                
-                <div class="service-item">
-                    <div class="service-icon">
-                        <i class="fas fa-suitcase"></i>
-                    </div>
-                    <h3>Guarda-volumes</h3>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Inscrição -->
-    <section class="section registration">
-        <div class="container">
-            <div class="section-title">
-                <h2>Inscrição</h2>
-            </div>
-            
-            <div class="registration-content">
-                <p>As inscrições estarão abertas de 11/05/2025 a 26/06/2025 ou até atingir o limite de 250 atletas.</p>
-                
-                <div class="price-cards">
-                    <div class="price-card">
-                        <div class="price-card-header">
-                            <h3>Inscrição Padrão</h3>
-                        </div>
-                        <div class="price-card-price">
-                            R$ 60,00
-                        </div>
-                        <ul class="price-card-features">
-                            <li>Kit Completo do Atleta</li>
-                            <li>Chip de Cronometragem</li>
-                            <li>Numeral de Corrida</li>
-                            <li>Medalha de Participação</li>
-                            <li>Seguro Atleta</li>
-                        </ul>
-                        <a href="inscricao.html" class="btn">Inscreva-se</a>
-                    </div>
-                </div>
-                
-                <p>Ao se inscrever neste evento você declara que leu e está de acordo com o regulamento do evento, participa por vontade própria e assume todos os riscos envolvidos na participação.</p>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Premiação -->
-    <section class="section awards">
-        <div class="container">
-            <div class="section-title">
-                <h2>Premiação</h2>
-            </div>
-            
-            <p class="text-center">Confira a premiação para os vencedores da 1ª Corrida de Rua de Antônio Gonçalves:</p>
-            
-            <table class="awards-table">
-                <thead>
-                    <tr>
-                        <th>Colocação</th>
-                        <th>Categoria Geral Masculino</th>
-                        <th>Categoria Geral Feminino</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1º Lugar</td>
-                        <td>Troféu + R$ 500,00</td>
-                        <td>Troféu + R$ 500,00</td>
-                    </tr>
-                    <tr>
-                        <td>2º Lugar</td>
-                        <td>Troféu + R$ 400,00</td>
-                        <td>Troféu + R$ 400,00</td>
-                    </tr>
-                    <tr>
-                        <td>3º Lugar</td>
-                        <td>Troféu + R$ 300,00</td>
-                        <td>Troféu + R$ 300,00</td>
-                    </tr>
-                </tbody>
-            </table>
-            
-            <p class="text-center" style="margin-top: 30px;">Todos os participantes que completarem a prova receberão medalha de participação.</p>
-        </div>
-    </section>
-    
-    <!-- Dúvidas -->
-    <section class="section">
-        <div class="container">
-            <div class="section-title">
-                <h2>Dúvidas e Informações</h2>
-            </div>
-            
-            <p class="text-center">Em caso de dúvidas ou para solicitar mais informações sobre este evento entre em contato através do WhatsApp:</p>
-            
-            <div class="text-center" style="margin: 30px 0;">
-                <a href="https://wa.me/5574999999999" class="btn" style="background-color: #25D366;">
-                    <i class="fab fa-whatsapp"></i> (74) 9 9999-9999
-                </a>
-            </div>
-            
-            <p class="text-center">Ou acesse nossa página de <a href="duvidas.html">Perguntas Frequentes</a>.</p>
-        </div>
-    </section>
-    
-    <!-- Footer -->
-    <footer>
-        <div class="container footer-container">
-            <div class="footer-column">
-                <h3>1ª Corrida de Rua</h3>
-                <p>A primeira corrida de rua oficial da cidade de Antônio Gonçalves, Bahia. Um evento histórico para o esporte na região.</p>
-                
-                <div class="social-links">
-                    <a href="#"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-whatsapp"></i></a>
-                </div>
-            </div>
-            
-            <div class="footer-column">
-                <h3>Links Rápidos</h3>
-                <ul class="footer-links">
-                    <li><a href="index.html">Início</a></li>
-                    <li><a href="sobre.html">Sobre</a></li>
-                    <li><a href="regulamento.html">Regulamento</a></li>
-                    <li><a href="inscricao.html">Inscrição</a></li>
-                    <li><a href="kit.html">Kit do Atleta</a></li>
-                    <li><a href="premiacao.html">Premiação</a></li>
-                    <li><a href="duvidas.html">Dúvidas</a></li>
-                    <li><a href="contato.html">Contato</a></li>
-                </ul>
-            </div>
-            
-            <div class="footer-column">
-                <h3>Contato</h3>
-                <ul class="footer-links">
-                    <li><i class="fas fa-map-marker-alt"></i> Praça Presidente Kennedy, Antônio Gonçalves - BA</li>
-                    <li><i class="fas fa-phone"></i> (74) 9 9999-9999</li>
-                    <li><i class="fas fa-envelope"></i> contato@corridaantonioGoncalves.com.br</li>
-                </ul>
-            </div>
-        </div>
-        
-        <div class="footer-bottom">
-            <div class="container">
-                <p>&copy; 2025 - 1ª Corrida de Rua de Antônio Gonçalves. Todos os direitos reservados.</p>
-            </div>
-        </div>
-    </footer>
-    
-    <!-- JavaScript -->
-    <script src="js/scripts.js"></script>
+        <p class="nota">Para patrocinar a 3ª edição, escolha o assunto Patrocínio.</p>
+      </div>
+      <form class="painel" id="formContato" novalidate>
+        <label class="campo" for="cNome">Seu nome<input id="cNome" name="nome" autocomplete="name" required maxlength="80"></label>
+        <label class="campo" for="cAssunto">Assunto<select id="cAssunto" name="assunto"><option>Dúvida</option><option>Patrocínio</option><option>Imprensa</option><option>Outro assunto</option></select></label>
+        <label class="campo" for="cMsg">Mensagem<textarea id="cMsg" name="msg" rows="4" required maxlength="600"></textarea></label>
+        <p class="erro" id="cErro" role="alert"></p>
+        <button class="bt bt-neon" type="submit">Preparar mensagem</button>
+        <div class="enviar" id="contatoOk" hidden><p>Mensagem pronta. Toque abaixo para enviar no WhatsApp.</p><a class="bt bt-zap" id="contatoZap" href="#" target="_blank" rel="noopener">Enviar no WhatsApp</a></div>
+      </form>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="rodape band" id="rodape">
+  <div class="wrap rodape-grade">
+    <div class="rodape-marca">
+      <img src="assets/img/logo.png" alt="AG Night Run" width="560" height="501" loading="lazy">
+      <p>Corrida de rua noturna de Antônio Gonçalves-BA. Largada e chegada na Praça Presidente Kennedy.</p>
+    </div>
+    <nav aria-label="Explorar"><h3>Explorar</h3><a href="#ag-night-run-2027">Prova 2027</a><a href="#resultados">Resultados</a><a href="#fotos">Fotos</a><a href="#area-do-atleta">Área do Atleta</a></nav>
+    <div><h3>Fale com a gente</h3><a class="zapLink" href="#" target="_blank" rel="noopener">WhatsApp <span data-zap-txt></span></a><a href="https://www.instagram.com/agnigthrun/" target="_blank" rel="noopener">Instagram @agnigthrun</a><a href="#contato">Contato</a></div>
+    <div><h3>Legal</h3><a href="#privacidade" data-abre="privacidade">Privacidade</a></div>
+    <p class="copy">© 2026 AG Night Run. Antônio Gonçalves-BA.</p>
+  </div>
+</footer>
+
+<a class="zap-flutuante zapLink" href="#" target="_blank" rel="noopener" aria-label="Falar com a organização no WhatsApp"><svg class="ic"><use href="#i-chat"/></svg><span>Dúvidas?</span></a>
+
+<dialog class="caixa" id="privacidade" aria-labelledby="t-priv">
+  <h2 id="t-priv">Privacidade</h2>
+  <p><b>Quais dados:</b> nome, WhatsApp, cidade e a distância que você escolhe nos formulários.</p>
+  <p><b>Para quê:</b> só para avisos sobre a AG Night Run, como a abertura das inscrições.</p>
+  <p><b>Como:</b> os formulários abrem uma conversa no WhatsApp da organização. Seus dados não são vendidos nem repassados.</p>
+  <p><b>Seus direitos:</b> peça a qualquer momento, pelo mesmo WhatsApp, para sair da lista ou apagar seus dados.</p>
+  <button class="bt bt-neon" type="button" data-fecha>Entendi</button>
+</dialog>
+
+<dialog class="lb" id="lb" aria-label="Fotos ampliadas">
+  <div class="lb-trilho" id="lbTrilho" tabindex="0"></div>
+  <p class="lb-legenda" id="lbLegenda"></p>
+  <button class="lb-bt lb-ant" type="button" id="lbAnt" aria-label="Foto anterior">‹</button>
+  <button class="lb-bt lb-prox" type="button" id="lbProx" aria-label="Próxima foto">›</button>
+  <button class="lb-fechar" type="button" data-fecha aria-label="Fechar">Fechar</button>
+</dialog>
+
+<script src="assets/site.js"></script>
 </body>
 </html>
